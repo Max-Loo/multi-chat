@@ -4,6 +4,17 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [0.5.20] - 2026-12-07
+
+### 🔧 杂项
+
+- **同步 openspec skills 支持生命周期动作**：更新 13 个 openspec skill 定义（15 个文件，+141/-134 行）
+  - 各步骤 skill 支持 lifecycle actions 配置与触发，store 作用域命令列表新增 `lifecycle actions`
+  - `openspec-onboard` 改为复用已安装的 propose/apply workflow，不再内置独立流程
+  - `openspec/references/answers.md` 新增 checks and actions 说明，移除过时的 `without-skills.md` 参考
+
+---
+
 ## [0.5.19] - 2026-11-28
 
 ### 🔧 杂项
