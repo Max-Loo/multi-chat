@@ -4,6 +4,14 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## [0.5.21] - 2026-12-19
+
+### 🔧 杂项
+
+- **更新版本 v0.5.21**：同步 `package.json`、`src-tauri/Cargo.toml`、`src-tauri/tauri.conf.json` 与 `Cargo.lock` 中的版本号
+
+---
+
 ## [0.5.20] - 2026-12-07
 
 ### 🔧 杂项
